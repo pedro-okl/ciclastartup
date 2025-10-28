@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+        <link rel="icon" sizes="192x192" href="../icons/ciclastartup.png">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="../style//import/@import.css">
+        <title>Cicla Startup</title>
+    </head>
+    <body>
+        <header class="active">
+            <div class="logo">
+                <img src="../icons/ciclastartup.png" alt="Logo Cicla">
+            </div>
+            <div class="menu active-menu">
+                <button class="menu-toggle" aria-label="Abrir menu">
+                    <i class='bxr bx-menu'></i>
+                </button>
+                <button class="menu-search" aria-label="Buscar">
+                    <i class="bi bi-search"></i>
+                </button>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../html/index.html">QUEM SOMOS</a></li>
+                    <li><a href="../html/transparencia.html">TRANSPARÊNCIA</a></li>
+                    <li><a href="../html/loja.html" id="abrir-menu">COLETA <i class="bi bi-chevron-down"></i></a></li>
+                    <li><a href="../html/loja.html">LOJA</a></li>
+                    <li><a href="../html/blog.html">BLOG</a></li>
+                    <li><a href="../html/atendimento.html"><i class="bi bi-headset"></i> SAC</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn-register">CADASTRE-SE</button>
+                <button class="btn-login">LOGIN</button>
+            </div>
+        </header>
+        <section class="s-main">
+            <div class="overlay-local"></div>
+        </section>
+        <section class="services">
+            <div class="container-service">
+                <div class="animations" id="animations"></div>
+                <div class="img-container">
+                    <img src="../icons/ciclastartup.png" alt="Imagem de Serviços">
+                </div>
+            </div>
+        </section>
+        <div class="menu-opcoes" id="menu-opcoes">
+            <div class="menu-box">
+                <span class="fechar" id="fechar-menu">&times;</span>
+                <img src="../icons/ciclastartup.png" alt="">
+                <a href="../html/pontos.html" class="btn-opcao"><i class="bi bi-person-bounding-box"></i> Usuario</a>
+                <a href="../html/login-business.html" class="btn-opcao"><i class="bi bi-person-fill-gear"></i> Acesso
+                    Empresa</a>
+            </div>
+        </div>
+        <footer>
+            <div class="footer-container">
+                <div class="footer-section about">
+                    <h3>Sobre Nós</h3>
+                    <p>A Cicla Startup é dedicada a promover a reciclagem e a sustentabilidade ambiental, transformando
+                        resíduos em oportunidades.</p>
+                </div>
+                <div class="footer-section links">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">QUEM SOMOS</a></li>
+                        <li><a href="services.html">LOCALIDADE</a></li>
+                        <li><a href="about.html">TRANSPARÊNCIA</a></li>
+                        <li><a href="services.html">PONTOS DE COLETA</a></li>
+                        <li><a href="contact.html">BLOG</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h3>Contato</h3>
+                    <p>Email: <a href="mailto:contato@ciclastartup.com">contato@ciclastartup.com</a></p>
+                    <p>Telefone: <a href="tel:+5534996523794">+55 34 99652-3794</a></p>
+                    <div class="socials">
+                        <a href="#" target="_blank"><i class="bi bi-facebook"></i></a>
+                        <a href="#" target="_blank"><i class="bi bi-instagram"></i></a>
+                        <a href="#" target="_blank"><i class="bi bi-whatsapp"></i></a>
+                        <a href="#" target="_blank"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Receba nossas novidades e dicas de reciclagem:</p>
+                    <form>
+                        <input type="email" placeholder="Seu email" required>
+                        <button type="submit">Cadastrar</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cicla Startup. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+    </body>
+    <script src="../js/json-connect.js"></script>
+    <script src="../js/animation.js"></script>
+    <script src="../js/colet.js"></script>
+</html>

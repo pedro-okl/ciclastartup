@@ -1,0 +1,31 @@
+[
+  {
+    "imagem": "../icons/ciclastartup.png",
+    "nome": "Responsavel Cicla",
+    "cargo": "CEO ",
+    "icone": "bxr  bx-leaf-alt",
+    "descricao": "Descrição a respeito dos cargos de cada um"
+  },
+  {
+    "imagem": "../icons/ciclastartup.png",
+    "nome": "Nome colaboradores",
+   "cargo": "COO ",
+    "icone": "bxr  bx-leaf-alt",
+    "descricao": "Descrição a respeito dos cargos de cada um"
+  },
+  {
+    "imagem": "../icons/ciclastartup.png",
+    "nome": "Nome colaboradores",
+   "cargo": "DIRETOR ",
+    "icone": "bxr  bx-leaf-alt",
+    "descricao": "Descrição a respeito dos cargos de cada um"
+  },
+    {
+    "imagem": "../icons/ciclastartup.png",
+    "nome": "Nome colaboradores",
+   "cargo": "COORDENADOR(A) ",
+    "icone": "bxr  bx-leaf-alt",
+    "descricao": "Descrição a respeito dos cargos de cada um"
+    
+  }
+]

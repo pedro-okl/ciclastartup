@@ -1,0 +1,27 @@
+
+.btn-get-started {
+    background-color: #2e7d32;
+    color: #fff;
+    border: none;
+    padding: 0.9rem 2rem;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    transition: background 0.3s ease, transform 0.25s ease;
+    z-index: 1;
+    box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+}
+
+.btn-get-started:hover {
+    background-color: #1b5e20;
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 6px 20px rgba(46, 125, 50, 0.35);
+}
+
+.btn-get-started:active {
+    transform: translateY(1px) scale(0.98);
+}
